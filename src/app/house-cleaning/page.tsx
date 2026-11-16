@@ -413,7 +413,7 @@ export default function ResidentialCleaningPage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">House Cleaning Guide</h2>
             <p className="text-gray-700 mb-4">
-              Searching for <strong>house cleaning near me</strong>? Our local team delivers professional, reliable results with flexible scheduling and clear checklists. We provide <strong>house cleaning services near me</strong> across Seminole County, tailored to your home&apos;s layout and priorities.
+              Searching for <strong>house cleaning near me</strong>? Our local team delivers professional, reliable results with flexible scheduling and clear checklists. We provide <strong>house cleaning services near me</strong> across Palm Beach County, tailored to your home&apos;s layout and priorities.
             </p>
             <p className="text-gray-700 mb-4">
               For homeowners looking for <strong>house cleaning services in boca-raton fl</strong>, our <strong>boca-raton house cleaning</strong> covers kitchens, bathrooms, living areas, and bedrooms—plus add‑ons like appliance interiors and window sills. We also work with property managers and realtors who need consistent <strong>house cleaners in boca-raton fl</strong> for turn‑key results.

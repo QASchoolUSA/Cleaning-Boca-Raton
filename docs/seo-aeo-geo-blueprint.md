@@ -1,7 +1,7 @@
 # Cleaning Boca Raton — SEO / AEO / GEO Search Dominance Blueprint
 
 **Business:** Cleaning Boca Raton (Cleaning Boca Raton LLC)  
-**Niche:** Cleaning services in Boca Raton, FL and Seminole County  
+**Niche:** Cleaning services in Boca Raton, FL and Palm Beach County  
 **Audiences:** Homeowners, apartment owners/renters, property managers, office & restaurant operators, Airbnb hosts  
 **Canonical site:** https://cleaningbocaraton.com  
 **Last updated:** 2026-07-10
@@ -16,7 +16,7 @@
 |---|---|
 | **Core entity** | Professional Cleaning Services in Boca Raton, FL |
 | **Brand entity** | Cleaning Boca Raton |
-| **Geo entity** | Boca Raton, Florida (Seminole County / Palm Beach County) |
+| **Geo entity** | Boca Raton, Florida (Palm Beach County) |
 | **Primary audience entities** | Homeowners, Apartment Owners, Property Managers, Office/Business Owners |
 
 ### 1.2 Top 5 Related Sub-Entities
@@ -56,7 +56,7 @@ Clusters are separated by **job-to-be-done + buyer persona**, not by keyword vol
 | Type | Items |
 |---|---|
 | **Transactional / commercial keywords** | `move out cleaning Boca Raton FL`, `apartment turnover cleaning Boca Raton`, `end of lease cleaning near me` |
-| **Informational long-tail questions** | How much does move-out cleaning cost in Boca Raton for a 2-bed apartment? · Will professional cleaning help me get my deposit back in Seminole County? · What do Boca Raton landlords check that DIY movers miss? |
+| **Informational long-tail questions** | How much does move-out cleaning cost in Boca Raton for a 2-bed apartment? · Will professional cleaning help me get my deposit back in Palm Beach County? · What do Boca Raton landlords check that DIY movers miss? |
 | **Intent gap** | Competitors say “we clean everything.” Experts publish **inspection-aligned checklists** (oven racks, track grooves, baseboard edges, inside cabinets), photo documentation workflows, key/code access SOPs, and realistic **empty vs furnished** time estimates. |
 
 ---
@@ -68,7 +68,7 @@ Clusters are separated by **job-to-be-done + buyer persona**, not by keyword vol
 | Type | Items |
 |---|---|
 | **Transactional / commercial keywords** | `Airbnb cleaning Boca Raton FL`, `vacation rental turnover cleaning Mizner Park`, `same day Airbnb cleaner Boca Raton` |
-| **Informational long-tail questions** | How fast can cleaners turn over an Airbnb between guests in Boca Raton? · What should an STR cleaning checklist include for 5-star reviews? · How do property managers coordinate multi-unit cleaning schedules in Seminole County? |
+| **Informational long-tail questions** | How fast can cleaners turn over an Airbnb between guests in Boca Raton? · What should an STR cleaning checklist include for 5-star reviews? · How do property managers coordinate multi-unit cleaning schedules in Palm Beach County? |
 | **Intent gap** | Most pages recycle national Airbnb tips. Experts document **linen/restock SKUs**, mid-stay vs full-turnover scopes, photo confirmation SLAs, lockbox/code protocols, and how Palm Beach County **same-day humidity** affects drying times for floors and linens. |
 
 ---

@@ -8,7 +8,7 @@ import { hasPhone, siteFacts } from '@/lib/siteFacts';
 export const metadata: Metadata = {
   title: 'About Us — Licensed House Cleaners in Boca Raton, FL',
   description:
-    'Meet Cleaning Boca Raton — bonded, insured house cleaners serving Boca Raton, Mizner Park, Boca West & Seminole County. 10+ years of trusted maid service and commercial cleaning.',
+    'Meet Cleaning Boca Raton — bonded, insured house cleaners serving Boca Raton, Mizner Park, Boca West & Palm Beach County. 10+ years of trusted maid service and commercial cleaning.',
   alternates: { canonical: 'https://cleaningbocaraton.com/about' },
   openGraph: {
     title: 'About Cleaning Boca Raton | Licensed House Cleaners in Boca Raton, FL',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'About Cleaning Boca Raton | Licensed House Cleaners in Boca Raton, FL',
     description:
-      'Bonded, insured house cleaners in Boca Raton, FL. Trusted maid service and commercial cleaning for Seminole County.',
+      'Bonded, insured house cleaners in Boca Raton, FL. Trusted maid service and commercial cleaning for Palm Beach County.',
     images: ['https://cleaningbocaraton.com/boca-raton-cleaning-about-us.webp'],
   },
 };
@@ -106,7 +106,7 @@ export default function AboutPage() {
             </h1>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
               Your local cleaning company for house cleaning, maid service, and commercial cleaning across Boca Raton,
-              Mizner Park, Boca West, and Seminole County.
+              Mizner Park, Boca West, and Palm Beach County.
             </p>
           </div>
         </div>
@@ -123,7 +123,7 @@ export default function AboutPage() {
                 to detail, and honest communication.
               </p>
               <p>
-                We are not a faceless national franchise. We are local house cleaners who understand Seminole County —
+                We are not a faceless national franchise. We are local house cleaners who understand Palm Beach County —
                 from historic homes near the Boca Raton Riverwalk to newer builds in Mizner Park and Boca West. Whether you
                 need recurring maid service, a one-time deep clean, move-out cleaning before a lease ends, or dependable
                 office cleaning for your business, we tailor every visit to your space, schedule, and budget.

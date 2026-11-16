@@ -165,7 +165,7 @@ export default function Page() {
           </h1>
           <p className="text-xl text-slate-600 leading-relaxed max-w-3xl">
             First-party pricing ranges from Cleaning Boca Raton for homeowners, apartment owners, and property managers
-            across Boca Raton and Seminole County—not recycled national averages.
+            across Boca Raton and Palm Beach County—not recycled national averages.
           </p>
         </header>
 
@@ -431,7 +431,7 @@ export default function Page() {
         </section>
 
         <AuthorBio
-          description="The Cleaning Boca Raton team publishes local pricing and humidity-aware cleaning guidance based on residential and commercial jobs across Boca Raton, Mizner Park, Boca West, and Seminole County."
+          description="The Cleaning Boca Raton team publishes local pricing and humidity-aware cleaning guidance based on residential and commercial jobs across Boca Raton, Mizner Park, Boca West, and Palm Beach County."
         />
       </article>
     </main>

@@ -95,7 +95,7 @@ export default function Page() {
       },
       {
         '@type': 'Question',
-        name: 'How do property managers coordinate multi-unit cleaning schedules in Seminole County?',
+        name: 'How do property managers coordinate multi-unit cleaning schedules in Palm Beach County?',
         acceptedAnswer: {
           '@type': 'Answer',
           text: 'Property managers share a rolling calendar of checkout and check-in times, lockbox codes, and unit-specific restock lists at least 24 hours ahead. Cleaning Boca Raton assigns crew size by bed count and stacks nearby Boca Raton, Mizner Park, and Boca West units to protect on-time rates.',
@@ -146,7 +146,7 @@ export default function Page() {
             Airbnb Turnover SLA in Boca Raton, FL: Same-Day Cleaning Standards for Hosts
           </h1>
           <p className="text-xl text-slate-600 leading-relaxed max-w-3xl">
-            Operational service levels for Airbnb and vacation-rental turnovers across Boca Raton, Mizner Park, and Seminole
+            Operational service levels for Airbnb and vacation-rental turnovers across Boca Raton, Mizner Park, and Palm Beach
             County—built for hosts and property managers who need guest-ready units on a clock.
           </p>
         </header>
@@ -381,7 +381,7 @@ export default function Page() {
           <p className="mt-6 text-slate-400 text-sm">Or email hello@cleaningbocaraton.com</p>
         </section>
 
-        <AuthorBio description="The Cleaning Boca Raton team supports Airbnb hosts and property managers across Boca Raton and Seminole County with same-day turnover workflows, linen standards, and photo QA." />
+        <AuthorBio description="The Cleaning Boca Raton team supports Airbnb hosts and property managers across Boca Raton and Palm Beach County with same-day turnover workflows, linen standards, and photo QA." />
       </article>
     </main>
   );

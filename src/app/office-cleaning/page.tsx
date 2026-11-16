@@ -184,7 +184,7 @@ export default function OfficeCleaningPage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Office Cleaning Guide</h2>
             <p className="text-gray-700 mb-4">
-              Searching for a trustworthy <strong>office cleaning service near me</strong>? We provide a comprehensive <strong>office cleaning service</strong> for professional spaces in Seminole County. From reception areas to conference rooms and restrooms, we maintain a consistent standard so your team and clients always arrive to a clean environment.
+              Searching for a trustworthy <strong>office cleaning service near me</strong>? We provide a comprehensive <strong>office cleaning service</strong> for professional spaces in Palm Beach County. From reception areas to conference rooms and restrooms, we maintain a consistent standard so your team and clients always arrive to a clean environment.
             </p>
             <p className="text-gray-700 mb-4">
               Our <strong>boca-raton office cleaning</strong> includes scheduled maintenance and periodic deep cleaning tailored to your building and traffic levels. We also offer <strong>office furniture cleaning boca-raton, fl</strong> for chairs, desks, tables, and partitions—removing dust, fingerprints, and smudges to keep everything looking polished.

@@ -486,7 +486,7 @@ export default function MoveInMoveOutPage() {
                 <div>
                   <h3 className="text-xl font-semibold text-gray-900 mb-3">Rental Communities</h3>
                   <p className="text-gray-600 mb-4">
-                    We work closely with property managers at major complexes near <strong>Seminole State College</strong> and along <strong>Mizner Park Blvd</strong>. We know the specific checklists required for full deposit returns in these communities.
+                    We work closely with property managers at major complexes near <strong>Florida Atlantic University</strong> and along <strong>Mizner Park Blvd</strong>. We know the specific checklists required for full deposit returns in these communities.
                   </p>
                   <ul className="space-y-1 text-gray-700">
                     <li className="flex items-start"><CheckCircle className="w-4 h-4 text-secondary mr-2 mt-1" /> Student Housing</li>

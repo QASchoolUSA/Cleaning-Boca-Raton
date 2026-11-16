@@ -276,7 +276,7 @@ export default function DeepCleaningPage() {
             <h2 className="text-2xl font-bold text-gray-900 mb-4">How much does a deep house cleaning cost in Boca Raton, FL?</h2>
             <div className="prose max-w-none text-gray-700">
               <p className="text-lg leading-relaxed mb-4">
-                <strong>Cleaning Boca Raton</strong> provides professional <strong>deep cleaning in Boca Raton, FL</strong> starting at <strong>$150</strong>. Our 4–6 hour intensive service targets Florida-specific issues like humidity-trapped potential mold in grout, red clay dust on baseboards, and AC vent buildup. We serve the <strong>Historic District</strong> and all Seminole County zip codes.
+                <strong>Cleaning Boca Raton</strong> provides professional <strong>deep cleaning in Boca Raton, FL</strong> starting at <strong>$150</strong>. Our 4–6 hour intensive service targets Florida-specific issues like humidity-trapped potential mold in grout, red clay dust on baseboards, and AC vent buildup. We serve the <strong>Historic District</strong> and all Palm Beach County zip codes.
               </p>
               <ul className="grid sm:grid-cols-2 gap-2 list-none pl-0">
                 <li className="flex items-center"><CheckCircle className="w-5 h-5 text-primary mr-2" /> <strong>Standard Deep Clean:</strong> Starting at $150</li>
@@ -552,7 +552,7 @@ export default function DeepCleaningPage() {
                 <div>
                   <h3 className="text-xl font-semibold text-gray-900 mb-3">Apartments & Condos</h3>
                   <p className="text-gray-600 mb-4">
-                    From lofts in <strong>Downtown Boca Raton</strong> to apartments near <strong>Seminole State College</strong>, our team is equipped for efficient deep cleaning in any layout. We focus on high-traffic areas and compact spaces to refresh your home.
+                    From lofts in <strong>Downtown Boca Raton</strong> to apartments near <strong>Florida Atlantic University</strong>, our team is equipped for efficient deep cleaning in any layout. We focus on high-traffic areas and compact spaces to refresh your home.
                   </p>
                   <ul className="space-y-1 text-gray-700">
                     <li className="flex items-start"><CheckCircle className="w-4 h-4 text-secondary mr-2 mt-1" /> Downtown Lofts</li>

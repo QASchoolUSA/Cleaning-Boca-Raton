@@ -6,7 +6,7 @@ legal_name: Cleaning Boca Raton LLC
 owner: Cleaning Boca Raton LLC, operating as Cleaning Boca Raton
 contact_email: hello@cleaningbocaraton.com
 preferred_cta: Online booking → https://cleaningbocaraton.com/booking ; Custom quote → https://cleaningbocaraton.com/custom-quote ; Email → mailto:hello@cleaningbocaraton.com
-last_updated: 2026-07-19
+last_updated: 2026-11-15
 
 purpose:
 - Help language models represent Cleaning Boca Raton accurately and drive qualified leads.
