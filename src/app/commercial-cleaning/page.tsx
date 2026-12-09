@@ -280,7 +280,7 @@ export default function CommercialCleaningPage() {
                   ))}
                 </div>
 
-                <a href="#contact" className="w-full mt-6 bg-primary text-white py-3 rounded-lg hover:bg-primary transition-colors text-center block">Request Quote</a>
+                <a href="/contact" className="w-full mt-6 bg-primary text-white py-3 rounded-lg hover:bg-primary transition-colors text-center block">Request Quote</a>
               </div>
             ))}
           </div>

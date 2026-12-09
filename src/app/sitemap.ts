@@ -41,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { url: '/office-cleaning', priority: 0.8, changeFrequency: 'monthly' as const },
         { url: '/booking', priority: 0.8, changeFrequency: 'monthly' as const },
         { url: '/custom-quote', priority: 0.7, changeFrequency: 'monthly' as const },
+        { url: '/contact', priority: 0.7, changeFrequency: 'monthly' as const },
         { url: '/about', priority: 0.7, changeFrequency: 'monthly' as const },
         { url: '/faq', priority: 0.6, changeFrequency: 'monthly' as const },
         { url: '/privacy-policy', priority: 0.3, changeFrequency: 'yearly' as const },
