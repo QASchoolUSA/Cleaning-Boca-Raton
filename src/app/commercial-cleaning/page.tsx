@@ -144,7 +144,7 @@ export default function CommercialCleaningPage() {
                 acceptedAnswer: {
                   '@type': 'Answer',
                   text:
-                    'Request a free custom quote at cleaningbocaraton.com/free-custom-quote or email hello@cleaningbocaraton.com. We tailor pricing to your space size, traffic, and schedule.',
+                    'Request a free custom quote at cleaningbocaraton.com/custom-quote or email hello@cleaningbocaraton.com. We tailor pricing to your space size, traffic, and schedule.',
                 },
               },
             ],
@@ -164,7 +164,7 @@ export default function CommercialCleaningPage() {
               <h1 data-cy="commercial-cleaning-title" className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Commercial Cleaning & Janitorial Services in Boca Raton, FL</h1>
               <p className="text-lg md:text-xl text-gray-700 leading-relaxed md:leading-loose">Boca Raton&apos;s premier commercial cleaning service providing exceptional business cleaning solutions. Our professional commercial cleaning service in Boca Raton ensures your workplace maintains the highest standards of cleanliness and hygiene. From small offices to large commercial facilities, we deliver reliable, comprehensive janitorial services that enhance your business image and create healthier work environments.</p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <a href="/free-custom-quote" className="bg-primary text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-primary transform hover:scale-105 transition-all duration-200 shadow-lg inline-block text-center">Get Custom Quote</a>
+                <a href="/custom-quote" className="bg-primary text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-primary transform hover:scale-105 transition-all duration-200 shadow-lg inline-block text-center">Get Custom Quote</a>
               </div>
             </div>
             <div className="relative">

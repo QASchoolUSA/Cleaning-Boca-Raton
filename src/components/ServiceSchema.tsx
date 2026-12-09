@@ -40,6 +40,13 @@ export default function ServiceSchema({
             name: providerName,
             image: providerImage,
             priceRange: '$$',
+            address: {
+                '@type': 'PostalAddress',
+                addressLocality: 'Boca Raton',
+                addressRegion: 'FL',
+                postalCode: '33432',
+                addressCountry: 'US',
+            },
         },
         areaServed: {
             '@type': 'City',

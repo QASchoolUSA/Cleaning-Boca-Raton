@@ -116,7 +116,7 @@ export default function PressureWashingPage() {
                 Restore curb appeal with exterior washing that’s safe, effective, and tailored to your home. Cleaning Boca Raton provides professional pressure washing in Boca Raton, Florida—removing mold, mildew, algae, and tough stains from siding, driveways, patios, gutters, and more.
               </p>
               <div className="flex flex-wrap gap-3">
-                <Link href="/free-custom-quote" className="inline-flex items-center px-5 py-3 bg-primary text-white rounded-lg hover:bg-primary transition-colors" data-cy="pressure-quote-button">
+                <Link href="/custom-quote" className="inline-flex items-center px-5 py-3 bg-primary text-white rounded-lg hover:bg-primary transition-colors" data-cy="pressure-quote-button">
                   <Sparkles className="w-5 h-5 mr-2" />
                   Get a Free Quote
                 </Link>
@@ -244,7 +244,7 @@ export default function PressureWashingPage() {
               <li className="flex items-start"><CheckCircle className="w-4 h-4 text-green-600 mr-2 mt-0.5" /> Transparent quotes and flexible scheduling</li>
             </ul>
             <div className="mt-4 flex flex-col sm:flex-row gap-3">
-              <Link href="/free-custom-quote" className="inline-flex items-center px-5 py-3 bg-primary text-white rounded-lg hover:bg-primary transition-colors">
+              <Link href="/custom-quote" className="inline-flex items-center px-5 py-3 bg-primary text-white rounded-lg hover:bg-primary transition-colors">
                 Get a Free Quote
                 <ArrowRight className="w-5 h-5 ml-2" />
               </Link>

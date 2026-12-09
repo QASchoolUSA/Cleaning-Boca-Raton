@@ -34,7 +34,7 @@ const Hero = () => {
       <div className="relative z-[2] container mx-auto flex min-h-[100svh] flex-col justify-end px-4 pb-16 pt-28 md:justify-center md:pb-24 md:pt-28">
         <div className="max-w-xl">
           <h1 className="hero-animate font-display text-[clamp(2.5rem,7.5vw,5rem)] leading-[0.95] tracking-tight text-white drop-shadow-sm">
-            Cleaning Boca Raton
+            House Cleaning in Boca Raton, FL
           </h1>
 
           <p className="hero-animate-delay mt-5 max-w-md text-lg leading-relaxed text-white/90 md:text-xl">
